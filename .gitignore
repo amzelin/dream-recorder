@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+*.local
+.DS_Store
+
+# 生成的临时文件
+server/briefs/
+server/server.log
+*.log
+
+# 临时文件
+.tmp/
